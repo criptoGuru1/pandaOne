@@ -1,0 +1,50 @@
+/* Custom Pixel Art Styles */
+
+:root {
+    --pixel-border: 3px solid #000;
+    --pixel-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+    --pixel-shadow-hover: 6px 6px 0px 0px rgba(0,0,0,1);
+    --pixel-shadow-active: 2px 2px 0px 0px rgba(0,0,0,1);
+}
+
+html { scroll-behavior: smooth; }
+
+.pixel-box {
+    border: var(--pixel-border);
+    border-radius: 8px; 
+    box-shadow: var(--pixel-shadow);
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-hover { cursor: pointer; }
+.btn-hover:hover { transform: translate(-2px, -2px); box-shadow: var(--pixel-shadow-hover); }
+.btn-hover:active { transform: translate(2px, 2px); box-shadow: var(--pixel-shadow-active); }
+
+.font-pixel { line-height: 1; }
+
+::-webkit-scrollbar { width: 12px; }
+::-webkit-scrollbar-track { background: #fdfaf5; border-left: 3px solid #000; }
+::-webkit-scrollbar-thumb { background: #e6492d; border: 3px solid #000; border-radius: 6px; }
+::-webkit-scrollbar-thumb:hover { background: #32cd32; }
+
+.imageRoad {
+  position: relative;
+  right: 25px;
+  bottom: -26px;
+  max-width: fit-content;
+}
+
+.jump {
+  display: inline-block;
+  animation: floatUpDown 2.2s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes floatUpDown {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
