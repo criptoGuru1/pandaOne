@@ -9,155 +9,130 @@
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=VT323&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 
-    <!-- Tailwind via CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'bg-main': '#fdfaf5',
-                        'brand-red': '#e6492d',
-                        'brand-green': '#32cd32',
-                        'card-bg': '#f3f0ea',
-                    },
-                    fontFamily: {
-                        'pixel': ['"VT323"', 'monospace'],
-                        'mono': ['"Space Mono"', 'monospace'],
-                    }
-                }
-            }
-        }
-    </script>
+    <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body class="bg-bg-main text-black font-mono antialiased overflow-x-hidden selection:bg-brand-red selection:text-white">
+<body class="page-body">
 
     <!-- Navbar -->
-    <nav class="w-full border-b-[3px] border-black bg-bg-main sticky top-0 z-50">
-        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
-            <div class="flex items-center gap-2 cursor-pointer" onclick="window.scrollTo(0,0)">
-                <div class="w-8 h-8 bg-brand-red rounded-full border-[3px] border-black"></div>
-                <span class="font-pixel text-3xl font-bold text-brand-red tracking-wider mt-1">RUGPANDA</span>
+    <nav class="navbar">
+        <div class="container navbar-inner">
+            <div class="logo-area" onclick="window.scrollTo(0,0)">
+                <div class="logo-icon"></div>
+                <span class="logo-text">RUGPANDA</span>
             </div>
 
-            <div class="hidden md:flex items-center gap-6 font-bold text-sm">
-                <a href="#home"
-                    class="nav-link text-brand-red underline decoration-2 underline-offset-4 transition-colors">HOME</a>
-                <a href="#about" class="nav-link hover:text-brand-red transition-colors">ABOUT</a>
-                <a href="#tokenomics" class="nav-link hover:text-brand-red transition-colors">TOKENOMICS</a>
-                <a href="#roadmap" class="nav-link hover:text-brand-red transition-colors">ROADMAP</a>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active">HOME</a>
+                <a href="#about" class="nav-link">ABOUT</a>
+                <a href="#tokenomics" class="nav-link">TOKENOMICS</a>
+                <a href="#roadmap" class="nav-link">ROADMAP</a>
             </div>
-            <div class="flex items-center gap-4">
-                <div class="hidden lg:flex gap-3 text-xl">
-                    <a href="#" class="hover:text-brand-red transition-colors"><img width="25" src="images/telegram-svgrepo-com.svg" alt=""></a>
-                    <a href="#" class="hover:text-brand-red transition-colors"><img width="25" src="images/twitter-3-svgrepo-com.svg" alt=""></a>
+
+            <div class="nav-actions">
+                <div class="social-links lg-only">
+                    <a href="#" class="social-link"><img src="images/telegram-svgrepo-com.svg" alt="Telegram"></a>
+                    <a href="#" class="social-link"><img src="images/twitter-3-svgrepo-com.svg" alt="Twitter"></a>
                 </div>
-                <button
-                    class="pixel-box bg-brand-red text-white font-bold py-2 px-4 text-sm flex items-center gap-2 btn-hover">
-                    <span class="bg-white w-3 h-3 rounded-full border-2 border-black block"></span> BUY ON PUMP.FUN
+                <button class="buyButton pixel-box btn btn-nav btn-hover">
+                    <span class="btn-dot"></span> BUY ON PUMP.FUN
                 </button>
             </div>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <section id="home" class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-8 items-center">
-        <div>
-            <h1 class="font-pixel text-7xl md:text-8xl lg:text-[140px] font-bold text-brand-red leading-[0.85] mb-6">
-                RUGPANDA</h1>
-            <h2 class="font-bold text-xl md:text-2xl mb-6 tracking-tight uppercase">Red Panda. Rug. Meme Coin.</h2>
-            <div class="space-y-2 mb-10 text-sm md:text-base font-medium">
+    <section id="home" class="container hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">RUGPANDA</h1>
+            <h2 class="hero-subtitle">Red Panda. Rug. Meme Coin.</h2>
+            <div class="hero-desc">
                 <p>A meme coin with attitude.</p>
                 <p>No promises. Just vibes.</p>
                 <p>Join the panda. Or get rugged.</p>
             </div>
-            <div class="flex flex-wrap gap-4">
-                <button
-                    class="pixel-box bg-brand-green text-white font-bold py-3 px-6 flex flex-col items-start btn-hover">
-                    <div class="flex items-center gap-2 text-lg">
-                        <span class="bg-white w-4 h-4 rounded-full border-2 border-black block"></span> BUY ON PUMP.FUN
+            <div class="hero-buttons">
+                <button class="pixel-box btn btn-buy btn-hover">
+                    <div class="btn-buy-top">
+                        <span class="btn-dot"></span> BUY ON PUMP.FUN
                     </div>
-                    <span class="text-[10px] font-normal tracking-wide uppercase">Launching on Solana</span>
+                    <span class="btn-buy-sub">Launching on Solana</span>
                 </button>
-                <button
-                    class="pixel-box bg-white text-black font-bold py-3 px-6 flex items-center gap-2 btn-hover text-lg">
+                <button class="pixel-box btn btn-community btn-hover">
                     JOIN COMMUNITY
                 </button>
             </div>
         </div>
-        <div class="relative w-full h-[400px] md:h-[500px] flex justify-center items-end">
-            <div
-                class="img-wrap w-full h-full flex items-center justify-center text-gray-500 font-bold text-center p-4 rounded-lg">
-                <img class="jump" src="images/rugpanda.png">
+        <div class="hero-image-wrapper">
+            <div class="hero-image-box">
+                <img class="jump" src="images/rugpanda.png" alt="Rugpanda">
             </div>
         </div>
     </section>
 
     <!-- Features -->
-    <section id="about" class="max-w-6xl mx-auto px-4 py-8">
-        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 bg-card-bg pixel-box p-6 relative z-10">
-            <div class="text-center flex flex-col items-center gap-3 bg-white pixel-box p-4">
-                <div class="text-4xl">🐼</div>
-                <h3 class="font-bold text-sm uppercase">100% Community</h3>
-                <p class="text-xs text-gray-700">Built by the community,<br>for the community.</p>
+    <section id="about" class="container section-padding">
+        <div class="features-grid pixel-box card-bg">
+            <div class="feature-card pixel-box">
+                <div class="feature-icon">🐼</div>
+                <h3>100% Community</h3>
+                <p>Built by the community,<br>for the community.</p>
             </div>
-            <div class="text-center flex flex-col items-center gap-3 bg-white pixel-box p-4">
-                <div class="text-4xl">🚀</div>
-                <h3 class="font-bold text-sm uppercase">Fair Launch</h3>
-                <p class="text-xs text-gray-700">Launched on Pump.fun.<br>No presale. No insiders.</p>
+            <div class="feature-card pixel-box">
+                <div class="feature-icon">🚀</div>
+                <h3>Fair Launch</h3>
+                <p>Launched on Pump.fun.<br>No presale. No insiders.</p>
             </div>
-            <div class="text-center flex flex-col items-center gap-3 bg-white pixel-box p-4">
-                <div class="text-4xl">🔥</div>
-                <h3 class="font-bold text-sm uppercase">LP Burned</h3>
-                <p class="text-xs text-gray-700">Liquidity burned.<br>Can't be rugged.</p>
+            <div class="feature-card pixel-box">
+                <div class="feature-icon">🔥</div>
+                <h3>LP Burned</h3>
+                <p>Liquidity burned.<br>Can't be rugged.</p>
             </div>
-            <div class="text-center flex flex-col items-center gap-3 bg-white pixel-box p-4">
-                <div class="text-4xl">🐾</div>
-                <h3 class="font-bold text-sm uppercase">Pure Meme</h3>
-                <p class="text-xs text-gray-700">No utility.<br>Just pure meme energy.</p>
+            <div class="feature-card pixel-box">
+                <div class="feature-icon">🐾</div>
+                <h3>Pure Meme</h3>
+                <p>No utility.<br>Just pure meme energy.</p>
             </div>
         </div>
     </section>
 
-    <!-- Tokenomics & About -->
-    <section id="tokenomics" class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-2 gap-8">
-        <div class="bg-card-bg pixel-box p-8 flex flex-col items-center relative">
-            <h3 class="font-pixel text-4xl font-bold mb-8 flex items-center gap-2 text-brand-green">
-                <span class="text-2xl">🌿</span> TOKENOMICS <span class="text-2xl">🌿</span>
+    <!-- Tokenomics & About Details -->
+    <section id="tokenomics" class="container section-padding dual-grid">
+        <!-- Tokenomics -->
+        <div class="pixel-box card-bg p-xl flex-col-center relative">
+            <h3 class="section-title text-green">
+                <span>🌿</span> TOKENOMICS <span>🌿</span>
             </h3>
-            <div class="flex flex-col md:flex-row items-center gap-8 mb-8 w-full justify-center">
-                <div
-                    class="w-48 h-48 rounded-full border-[12px] border-brand-red flex items-center justify-center bg-white shadow-[inset_0_0_0_4px_#000,0_0_0_4px_#000]">
-                    <div class="text-center">
-                        <span class="font-bold text-5xl block">99%</span>
-                        <span class="text-xs font-bold uppercase">Community</span>
+            <div class="tokenomics-content">
+                <div class="token-circle">
+                    <div class="token-circle-inner">
+                        <span class="token-percent">99%</span>
+                        <span class="token-label">Community</span>
                     </div>
                 </div>
-                <div class="space-y-6 font-bold text-sm">
-                    <div class="flex items-center gap-4 bg-white pixel-box py-2 px-4 w-full">
-                        <div class="w-6 h-6 bg-brand-red border-[3px] border-black"></div>
+                <div class="token-legend">
+                    <div class="legend-item pixel-box">
+                        <div class="legend-color bg-red"></div>
                         <div>99%<br>COMMUNITY</div>
                     </div>
-                    <div class="flex items-center gap-4 bg-white pixel-box py-2 px-4 w-full">
-                        <div class="w-6 h-6 bg-brand-green border-[3px] border-black"></div>
+                    <div class="legend-item pixel-box">
+                        <div class="legend-color bg-green"></div>
                         <div>1%<br>CHAOS</div>
                     </div>
                 </div>
             </div>
-            <div class="text-center font-bold text-sm border-t-[3px] border-black w-full pt-6 text-brand-green mt-4">
+            <div class="token-footer">
                 99% COMMUNITY. 1% CHAOS.<br>PERFECT BALANCE.
             </div>
         </div>
 
-        <div id="about" class="bg-card-bg pixel-box p-8 relative">
-            <h3 class="font-bold text-2xl uppercase mb-6">About Rugpanda</h3>
-            <div class="space-y-4 font-medium text-sm">
+        <!-- About Text -->
+        <div class="pixel-box card-bg p-xl relative">
+            <h3 class="about-title">About Rugpanda</h3>
+            <div class="about-text">
                 <p>RUGPANDA is the cutest degen on Solana.</p>
                 <p>Born to vibe, not to survive.</p>
                 <p>No roadmap of lies,<br>just chaos and community.</p>
@@ -165,111 +140,83 @@
                 <p>Fueled by degeneracy.</p>
                 <p>The only goal? Take over.</p>
             </div>
-            <div
-                class="absolute bottom-6 right-6 w-32 h-32 flex items-center justify-center text-xs text-center text-gray-500 font-bold rounded-lg">
-                <img src="images/rugpandaHello.jpg" alt="">
+            <div class="about-image">
+                <img src="images/rugpandaHello.jpg" alt="Hello">
             </div>
         </div>
     </section>
 
     <!-- Roadmap -->
-    <section id="roadmap" class="max-w-6xl mx-auto px-4 py-12 mb-20">
-        <div class="bg-white pixel-box p-10 text-center relative">
-            <h3 class="font-bold text-2xl uppercase mb-12 flex items-center justify-center gap-2 text-brand-green">
-                <span class="text-xl">🌿</span> ROADMAP <span class="text-xl">🌿</span>
+    <section id="roadmap" class="container section-padding mb-xl">
+        <div class="pixel-box bg-white p-xl text-center relative">
+            <h3 class="section-title text-green justify-center mb-lg">
+                <span>🌿</span> ROADMAP <span>🌿</span>
             </h3>
 
-            <div class="flex flex-col md:flex-row justify-between items-start gap-6 relative">
-                <div class="hidden md:block absolute top-12 left-[10%] right-[10%] h-[3px] bg-black z-0"></div>
+            <div class="roadmap-grid relative">
+                <div class="roadmap-line hidden-mobile"></div>
 
-                <div class="flex flex-col items-center relative z-10 w-full md:w-1/4 bg-white">
-                    <div
-                        class="text-4xl mb-4 bg-card-bg w-20 h-20 rounded-full border-[3px] border-black flex items-center justify-center shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
-                        🚀</div>
-                    <div
-                        class="w-8 h-8 rounded-full bg-brand-green text-white font-bold border-[3px] border-black flex items-center justify-center mb-3 text-lg">
-                        1</div>
-                    <h4 class="font-bold text-sm uppercase">Launch</h4>
-                    <p class="text-xs text-gray-600 mt-2">Launch on<br>Pump.fun</p>
+                <div class="roadmap-step">
+                    <div class="step-icon pixel-box">🚀</div>
+                    <div class="step-number">1</div>
+                    <h4>Launch</h4>
+                    <p>Launch on<br>Pump.fun</p>
                 </div>
-
-                <div class="flex flex-col items-center relative z-10 w-full md:w-1/4 bg-white">
-                    <div
-                        class="text-4xl mb-4 bg-card-bg w-20 h-20 rounded-full border-[3px] border-black flex items-center justify-center shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
-                        🐼</div>
-                    <div
-                        class="w-8 h-8 rounded-full bg-brand-green text-white font-bold border-[3px] border-black flex items-center justify-center mb-3 text-lg">
-                        2</div>
-                    <h4 class="font-bold text-sm uppercase">Grow</h4>
-                    <p class="text-xs text-gray-600 mt-2">Grow the community<br>& spread the word</p>
+                <div class="roadmap-step">
+                    <div class="step-icon pixel-box">🐼</div>
+                    <div class="step-number">2</div>
+                    <h4>Grow</h4>
+                    <p>Grow the community<br>& spread the word</p>
                 </div>
-
-                <div class="flex flex-col items-center relative z-10 w-full md:w-1/4 bg-white">
-                    <div
-                        class="text-4xl mb-4 bg-card-bg w-20 h-20 rounded-full border-[3px] border-black flex items-center justify-center shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
-                        📊</div>
-                    <div
-                        class="w-8 h-8 rounded-full bg-brand-green text-white font-bold border-[3px] border-black flex items-center justify-center mb-3 text-lg">
-                        3</div>
-                    <h4 class="font-bold text-sm uppercase">Listings</h4>
-                    <p class="text-xs text-gray-600 mt-2">CMC, CG<br>& more listings</p>
+                <div class="roadmap-step">
+                    <div class="step-icon pixel-box">📊</div>
+                    <div class="step-number">3</div>
+                    <h4>Listings</h4>
+                    <p>CMC, CG<br>& more listings</p>
                 </div>
-
-                <div class="flex flex-col items-center relative z-10 w-full md:w-1/4 bg-white">
-                    <div
-                        class="text-4xl mb-4 bg-card-bg w-20 h-20 rounded-full border-[3px] border-black flex items-center justify-center shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
-                        👑</div>
-                    <div
-                        class="w-8 h-8 rounded-full bg-brand-green text-white font-bold border-[3px] border-black flex items-center justify-center mb-3 text-lg">
-                        4</div>
-                    <h4 class="font-bold text-sm uppercase">Takeover</h4>
-                    <p class="text-xs text-gray-600 mt-2">Global domination.<br>RUG everything.</p>
+                <div class="roadmap-step">
+                    <div class="step-icon pixel-box">👑</div>
+                    <div class="step-number">4</div>
+                    <h4>Takeover</h4>
+                    <p>Global domination.<br>RUG everything.</p>
                 </div>
             </div>
 
-            <div
-                class="absolute -bottom-12 right-10 w-32 h-32 hidden md:block flex items-center justify-center text-xs text-center text-gray-500 font-bold rounded-lg">
-                <img class="imageRoad" src="images/rugpandaHearth.png" alt="">
+            <div class="roadmap-deco-img hidden-mobile">
+                <img class="imageRoad" src="images/rugpandaHearth.png" alt="Heart">
             </div>
-            <div
-                class="absolute -bottom-16 right-48 bg-white pixel-box p-3 font-pixel text-xl font-bold hidden md:block z-20">
+            <div class="roadmap-deco-text pixel-box hidden-mobile">
                 WAGMI<br>LFG!
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="bg-black text-white py-8 border-t-[6px] border-brand-red">
-        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6">
-            <div class="flex items-center gap-3">
-                <div class="w-8 h-8 bg-brand-red rounded-full border-[3px] border-white"></div>
-                <span class="font-pixel text-3xl font-bold text-white tracking-wider mt-1">RUGPANDA</span>
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="logo-area">
+                <div class="logo-icon white-border"></div>
+                <span class="logo-text text-white">RUGPANDA</span>
             </div>
-            <div class="text-center">
-                <div class="font-bold text-sm mb-2 flex items-center justify-center gap-2 cursor-pointer hover:text-brand-red transition-colors"
-                    id="copyCaBtn">
-                    CA: COMING SOON ON PUMP.FUN <span class="text-xl">📄</span>
+            <div class="footer-center">
+                <div class="copy-ca" id="copyCaBtn">
+                    CA: COMING SOON ON PUMP.FUN <span>📄</span>
                 </div>
-                <p class="text-[10px] text-gray-400 tracking-wider uppercase">Red Panda. Rug. Meme Coin. © 2026
-                    Rugpanda. All Rights Reserved.</p>
+                <p class="copyright">Red Panda. Rug. Meme Coin. © 2026 Rugpanda. All Rights Reserved.</p>
             </div>
-            <div class="flex gap-5 text-2xl">
-                <a href="#"
-                    class="hover:text-brand-red transition-colors hover:-translate-y-1 transform duration-200"><img width="30" src="images/telegram-outline-svgrepo-com (3).svg" alt=""></a>
-                <a href="#"
-                    class="hover:text-brand-red transition-colors hover:-translate-y-1 transform duration-200"><img width="30" src="images/twitter-svgrepo-com (2).svg" alt=""></a>
+            <div class="social-links footer-socials">
+                <a href="#" class="social-link"><img src="images/telegram-outline-svgrepo-com (3).svg" alt="Telegram"></a>
+                <a href="#" class="social-link"><img src="images/twitter-svgrepo-com (2).svg" alt="Twitter"></a>
             </div>
         </div>
     </footer>
 
     <!-- Toast -->
-    <div id="toast"
-        class="fixed bottom-5 right-5 bg-brand-green text-white font-bold px-6 py-3 pixel-box transform translate-y-20 opacity-0 transition-all duration-300 z-50 pointer-events-none">
+    <div id="toast" class="toast pixel-box">
         Contract Copied! 🐼
     </div>
 
     <!-- JS -->
     <script src="js/main.js"></script>
 </body>
-
 </html>
