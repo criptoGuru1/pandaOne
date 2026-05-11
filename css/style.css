@@ -807,11 +807,12 @@ body {
 }
 
 @media (max-width: 420px) {
-
   .jump {
     width: 100%;
   }
+}
 
+@media (max-width: 500px) {
   .buyButton {
     display: none;
   }
