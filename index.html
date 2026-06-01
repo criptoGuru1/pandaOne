@@ -11,6 +11,7 @@
 </head>
 <body class="page-body">
 
+
     <!-- Navbar -->
     <nav class="navbar">
         <div class="container navbar-inner">
@@ -35,12 +36,13 @@
                         </svg>
                     </a>
                 </div>
-                <button disabled class="buyButton pixel-box btn btn-nav" style="cursor:not-allowed;opacity:0.5;">
-                    <span class="btn-dot"></span> BUY ON PUMP.FUN.
-                </button>
+                <a href="https://pump.fun/coin/CsPv5pc4Y1sVzjhnbrZr9SkupTxXmQuFSrw7hJtepump" target="_blank" rel="noopener noreferrer" class="buyButton pixel-box btn btn-nav">
+                    <span class="btn-dot"></span> BUY ON PUMP.FUN
+                </a>
             </div>
         </div>
     </nav>
+
 
     <!-- Hero -->
     <section id="home" class="container hero-section">
@@ -54,10 +56,10 @@
                 <p>Join the panda. Or get rugged.</p>
             </div>
             <div class="hero-buttons">
-                <button disabled class="pixel-box btn btn-buy" style="cursor:not-allowed;opacity:0.6;">
+                <a href="https://pump.fun/coin/CsPv5pc4Y1sVzjhnbrZr9SkupTxXmQuFSrw7hJtepump" target="_blank" rel="noopener noreferrer" class="pixel-box btn btn-buy btn-hover">
                     <div class="btn-buy-top"><span class="btn-dot"></span> BUY ON PUMP.FUN</div>
                     <span class="btn-buy-sub">Launching on Solana</span>
-                </button>
+                </a>
                 <a href="https://t.me/RUGPANDA" target="_blank" rel="noopener noreferrer" class="pixel-box btn btn-community btn-hover">
                     JOIN COMMUNITY
                 </a>
@@ -69,6 +71,7 @@
             </div>
         </div>
     </section>
+
 
     <!-- Features -->
     <section id="about" class="container section-padding">
@@ -95,6 +98,7 @@
             </div>
         </div>
     </section>
+
 
     <!-- Tokenomics & About -->
     <section id="tokenomics" class="container section-padding dual-grid">
@@ -125,6 +129,7 @@
             </div>
         </div>
 
+
         <div class="pixel-box card-bg p-xl relative">
             <h3 class="about-title">About Rugpanda</h3>
             <div class="about-text">
@@ -141,6 +146,7 @@
         </div>
     </section>
 
+
     <!-- Roadmap -->
     <section id="roadmap" class="container section-padding mb-xl">
         <div class="pixel-box p-xl text-center relative roadmap-detailed-wrap">
@@ -149,7 +155,9 @@
             </h3>
             <p class="roadmap-tagline">CHAOS IS OUR BRAND. 🐾</p>
 
+
             <div class="roadmap-phases-grid">
+
 
                 <div class="phase-card pixel-box phase-reveal" data-phase="1">
                     <div class="phase-header">
@@ -175,6 +183,7 @@
                     </div>
                 </div>
 
+
                 <div class="phase-card pixel-box phase-reveal" data-phase="2">
                     <div class="phase-header">
                         <div class="phase-num-badge">2</div>
@@ -197,6 +206,7 @@
                         mission difficulty:<br><span class="difficulty-text">impossible</span>
                     </div>
                 </div>
+
 
                 <div class="phase-card pixel-box phase-reveal" data-phase="3">
                     <div class="phase-header">
@@ -221,6 +231,7 @@
                     </div>
                 </div>
 
+
                 <div class="phase-card pixel-box phase-reveal" data-phase="4">
                     <div class="phase-header">
                         <div class="phase-num-badge">4</div>
@@ -244,6 +255,7 @@
                     </div>
                 </div>
 
+
                 <div class="phase-card phase-card--wide pixel-box phase-reveal" data-phase="5">
                     <div class="phase-header">
                         <div class="phase-num-badge">5</div>
@@ -264,6 +276,7 @@
                     </div>
                 </div>
 
+
                 <div class="phase-card phase-card--logo pixel-box phase-reveal" data-phase="6">
                     <div class="phase-logo-content">
                         <div class="big-logo-text">
@@ -275,10 +288,12 @@
                     </div>
                 </div>
 
+
             </div>
 
+
             <div class="roadmap-bottom">
-                <div class="road-ca pixel-box">CA: <span class="text-brand-red">XXXXXXXXXX</span></div>
+                <div class="road-ca pixel-box" id="copyCaBtn" onclick="copyCA()" style="cursor:pointer;">CA: <span class="text-brand-red">CsPv5pc4Y1sVzjhnbrZr9SkupTxXmQuFSrw7hJtepump</span> <span>📄</span></div>
                 <div class="road-solana">
                     <svg width="20" height="20" viewBox="0 0 397.7 311.7" aria-hidden="true">
                         <path d="M64.6 237.9c2.4-2.4 5.7-3.8 9.2-3.8h317.4c5.8 0 8.7 7 4.6 11.1l-62.7 62.7c-2.4 2.4-5.7 3.8-9.2 3.8H6.5c-5.8 0-8.7-7-4.6-11.1l62.7-62.7z" fill="#9945FF"/>
@@ -292,6 +307,7 @@
         </div>
     </section>
 
+
     <!-- Footer -->
     <footer class="footer">
         <div class="container footer-inner">
@@ -300,8 +316,8 @@
                 <span class="logo-text text-white">RUGPANDA</span>
             </div>
             <div class="footer-center">
-                <div class="copy-ca" id="copyCaBtn" style="opacity:0.7;pointer-events:none;">
-                    CA: COMING SOON ON PUMP.FUN <span>📄</span>
+                <div class="copy-ca" id="copyCaBtnFooter" onclick="copyCA()" style="cursor:pointer;">
+                    CA: CsPv5pc4Y1sVzjhnbrZr9SkupTxXmQuFSrw7hJtepump <span>📄</span>
                 </div>
                 <p class="copyright">Red Panda. Rug. Meme Coin. © 2026 Rugpanda. All Rights Reserved.</p>
             </div>
@@ -318,8 +334,20 @@
         </div>
     </footer>
 
+
     <div id="toast" class="toast pixel-box">Contract Copied! 🐼</div>
 
+
     <script src="js/main.js"></script>
+    <script>
+        function copyCA() {
+            const ca = 'CsPv5pc4Y1sVzjhnbrZr9SkupTxXmQuFSrw7hJtepump';
+            navigator.clipboard.writeText(ca).then(function() {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(function() { toast.classList.remove('show'); }, 2000);
+            });
+        }
+    </script>
 </body>
 </html>
